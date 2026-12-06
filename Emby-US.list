@@ -3,7 +3,7 @@ DOMAIN,lite.cn2gias.uk
 DOMAIN,mm.vban.xyz
 DOMAIN,emby2.69yun69.com
 DOMAIN,emby.younoyes.com
-DOMAIN,mygms.mobaiemby.site
+DOMAIN-SUFFIX,mygms.mobaiemby.site
 DOMAIN,stream-1.sadchicktv.com
 DOMAIN,mi.miraiemby.com
 DOMAIN,emby.echoflix.de
@@ -14,4 +14,4 @@ DOMAIN,emby.siyouyun.eu.org
 DOMAIN-SUFFIX,dqx99999.shop
 DOMAIN,emby-cf.suil.dpdns.org
 DOMAIN,media.echoflix.de
-DOMAIN,fw1csvwe.mobaiemby.site
+DOMAIN-SUFFIX,fw1csvwe.mobaiemby.site
